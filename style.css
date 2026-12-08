@@ -1,50 +1,133 @@
-/* ==========================================================
-   My section's styles
-   Every page in this section uses this one file.
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Montserrat:wght@400;700&display=swap");
 
-   Pages in this main folder link to it with:
-       <link rel="stylesheet" href="style.css">
-   Pages inside warm-ups, classwork, and projects use ../ to go up a folder:
-       <link rel="stylesheet" href="../style.css">
+/* ===== My portfolio stylesheet ===== */
+* {
+  box-sizing: border-box;
+}
 
-   We'll write styles here starting Monday.
-   ========================================================== */
 body {
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    line-height: 2.6;
-    margin: 0;
-    padding: 0;
-    background-color: #1ba7b1;
-    color: #0bfad2;
-    line-height: 2.5;
-    box-sizing: border-box;
-    min-height: 15vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    text-align: center;
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  background-color: #faf7f0;
+  color: #2b2d42;
+  line-height: 1.6;
+}
 
-}
-h1 {
-    font-size: 5.5rem;
-    margin-bottom: 1rem;
-    text-align: right-center;
-    color: #5f0bfa;
-}
-h2 {
-    font-size: 3.5rem;
-    margin-bottom: 0.95rem;
-}
+h1,
+h2,
 h3 {
-    font-size: 1.5rem;
-    margin-bottom: 0.5rem;
+  font-family: "Poppins", sans-serif;
 }
-a:hover {
-    color: #11db2c;
+
+a {
+  color: #3d405b;
 }
-a:hover {
-    color: #528f91;
+
+/* ----- Nav bar ----- */
+header {
+  background-color: #3d405b;
 }
-a:hover {
-    color: #c5d4cd;
+
+nav {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+}
+
+/* ----- Portfolio home page ----- */
+
+.hero {
+  background-color: #3d405b;
+  color: #ffffff;
+  padding: 48px 32px;
+  border-radius: 16px;
+}
+
+.hello {
+  color: #e07a5f;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+.hero h1 {
+  color: #ffffff;
+  font-size: 48px;
+  margin: 8px 0;
+}
+
+.about,
+.featured,
+.all-work {
+  padding: 24px 0;
+}
+
+.cards {
+  display: flex;
+  gap: 24px;
+}
+
+.card {
+  flex: 1;
+  background-color: #ffffff;
+  padding: 16px;
+  border-radius: 12px;
+  border-top: 6px solid #e07a5f;
+}
+
+.card a {
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+.work-links {
+  display: flex;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+}
+
+.work-links a {
+  display: inline-block;
+  border: 2px solid #3d405b;
+  font-weight: bold;
+  padding: 8px 18px;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  padding: 24px;
 }
