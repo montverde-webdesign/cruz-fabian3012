@@ -1,0 +1,53 @@
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    line-height: 2.6;
+    margin: 0;
+    padding: 0;
+    background-color: #1ba7b1;
+    color: #0bfad2;
+    line-height: 2.5;
+    box-sizing: border-box;
+    min-height: 15vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+
+}
+
+h1 {
+  color: #1fa38a;
+
+}
+h2 {
+    font-size: 3.5rem;
+    margin-bottom: 0.95rem;
+}
+h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+a:hover {
+    color: #11db2c;
+}
+a:hover {
+    color: #528f91;
+}
+a:hover {
+    color: #c5d4cd;
+}
+/* Color boxes for my style guide */
+.palette {
+  list-style: none;
+  padding: 0;
+}
+
+.swatch {
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  border: 1px solid #999999;
+  vertical-align: middle;
+  margin-right: 8px;
+}
